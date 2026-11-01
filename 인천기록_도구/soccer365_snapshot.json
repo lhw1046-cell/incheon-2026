@@ -1,6 +1,90 @@
 {
-    "collectedAt":  "2026-10-26T14:23:02",
+    "collectedAt":  "2026-11-02T07:50:07",
     "results":  [
+                    {
+                        "round":  34,
+                        "gameId":  "2566759",
+                        "date":  {
+                                     "display":  "11월 1일",
+                                     "dow":  "일",
+                                     "iso":  "2026-11-01"
+                                 },
+                        "home":  "서울",
+                        "away":  "인천",
+                        "homeScore":  0,
+                        "awayScore":  1,
+                        "href":  "/games/2566759/"
+                    },
+                    {
+                        "round":  34,
+                        "gameId":  "2566757",
+                        "date":  {
+                                     "display":  "11월 1일",
+                                     "dow":  "일",
+                                     "iso":  "2026-11-01"
+                                 },
+                        "home":  "울산",
+                        "away":  "강원",
+                        "homeScore":  2,
+                        "awayScore":  1,
+                        "href":  "/games/2566757/"
+                    },
+                    {
+                        "round":  34,
+                        "gameId":  "2566755",
+                        "date":  {
+                                     "display":  "10월 31일",
+                                     "dow":  "토",
+                                     "iso":  "2026-10-31"
+                                 },
+                        "home":  "전북",
+                        "away":  "대전",
+                        "homeScore":  0,
+                        "awayScore":  0,
+                        "href":  "/games/2566755/"
+                    },
+                    {
+                        "round":  34,
+                        "gameId":  "2566760",
+                        "date":  {
+                                     "display":  "11월 1일",
+                                     "dow":  "일",
+                                     "iso":  "2026-11-01"
+                                 },
+                        "home":  "안양",
+                        "away":  "부천",
+                        "homeScore":  2,
+                        "awayScore":  1,
+                        "href":  "/games/2566760/"
+                    },
+                    {
+                        "round":  34,
+                        "gameId":  "2566758",
+                        "date":  {
+                                     "display":  "11월 1일",
+                                     "dow":  "일",
+                                     "iso":  "2026-11-01"
+                                 },
+                        "home":  "포항",
+                        "away":  "제주",
+                        "homeScore":  1,
+                        "awayScore":  1,
+                        "href":  "/games/2566758/"
+                    },
+                    {
+                        "round":  34,
+                        "gameId":  "2566756",
+                        "date":  {
+                                     "display":  "10월 31일",
+                                     "dow":  "토",
+                                     "iso":  "2026-10-31"
+                                 },
+                        "home":  "광주",
+                        "away":  "김천",
+                        "homeScore":  1,
+                        "awayScore":  1,
+                        "href":  "/games/2566756/"
+                    },
                     {
                         "round":  33,
                         "gameId":  "2400384",
@@ -2775,7 +2859,342 @@
                     }
                 ],
     "schedule":  [
-
+                     {
+                         "round":  35,
+                         "gameId":  "2566761",
+                         "date":  {
+                                      "display":  "11월 7일",
+                                      "dow":  "토",
+                                      "iso":  "2026-11-07"
+                                  },
+                         "home":  "제주",
+                         "away":  "광주",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-gvangyu-chedju-yunayted-smotret-onlayn/"
+                     },
+                     {
+                         "round":  35,
+                         "gameId":  "2566762",
+                         "date":  {
+                                      "display":  "11월 7일",
+                                      "dow":  "토",
+                                      "iso":  "2026-11-07"
+                                  },
+                         "home":  "김천",
+                         "away":  "안양",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-anyan-sangju-sangmu-smotret-onlayn/"
+                     },
+                     {
+                         "round":  35,
+                         "gameId":  "2566766",
+                         "date":  {
+                                      "display":  "11월 8일",
+                                      "dow":  "일",
+                                      "iso":  "2026-11-08"
+                                  },
+                         "home":  "부천",
+                         "away":  "포항",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-puchhon-1995-phohan-stilers-smotret-onlayn/"
+                     },
+                     {
+                         "round":  35,
+                         "gameId":  "2566763",
+                         "date":  {
+                                      "display":  "11월 8일",
+                                      "dow":  "일",
+                                      "iso":  "2026-11-08"
+                                  },
+                         "home":  "대전",
+                         "away":  "인천",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-tedjon-sitizen-inchhon-yun-smotret-onlayn/"
+                     },
+                     {
+                         "round":  35,
+                         "gameId":  "2566764",
+                         "date":  {
+                                      "display":  "11월 8일",
+                                      "dow":  "일",
+                                      "iso":  "2026-11-08"
+                                  },
+                         "home":  "서울",
+                         "away":  "울산",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-seul-ulsan-hende-smotret-onlayn/"
+                     },
+                     {
+                         "round":  35,
+                         "gameId":  "2566765",
+                         "date":  {
+                                      "display":  "11월 8일",
+                                      "dow":  "일",
+                                      "iso":  "2026-11-08"
+                                  },
+                         "home":  "강원",
+                         "away":  "전북",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-kanvon-chonbuk-motors-smotret-onlayn/"
+                     },
+                     {
+                         "round":  36,
+                         "gameId":  "2566767",
+                         "date":  {
+                                      "display":  "11월 21일",
+                                      "dow":  "토",
+                                      "iso":  "2026-11-21"
+                                  },
+                         "home":  "전북",
+                         "away":  "서울",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-chonbuk-motors-seul-smotret-onlayn/"
+                     },
+                     {
+                         "round":  36,
+                         "gameId":  "2566769",
+                         "date":  {
+                                      "display":  "11월 21일",
+                                      "dow":  "토",
+                                      "iso":  "2026-11-21"
+                                  },
+                         "home":  "강원",
+                         "away":  "대전",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-kanvon-tedjon-sitizen-smotret-onlayn/"
+                     },
+                     {
+                         "round":  36,
+                         "gameId":  "2566770",
+                         "date":  {
+                                      "display":  "11월 21일",
+                                      "dow":  "토",
+                                      "iso":  "2026-11-21"
+                                  },
+                         "home":  "인천",
+                         "away":  "울산",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-inchhon-yun-ulsan-hende-smotret-onlayn/"
+                     },
+                     {
+                         "round":  36,
+                         "gameId":  "2566768",
+                         "date":  {
+                                      "display":  "11월 21일",
+                                      "dow":  "토",
+                                      "iso":  "2026-11-21"
+                                  },
+                         "home":  "포항",
+                         "away":  "안양",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-anyan-phohan-stilers-smotret-onlayn/"
+                     },
+                     {
+                         "round":  36,
+                         "gameId":  "2566771",
+                         "date":  {
+                                      "display":  "11월 22일",
+                                      "dow":  "일",
+                                      "iso":  "2026-11-22"
+                                  },
+                         "home":  "김천",
+                         "away":  "제주",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-sangju-sangmu-chedju-yunayted-smotret-onlayn/"
+                     },
+                     {
+                         "round":  36,
+                         "gameId":  "2566772",
+                         "date":  {
+                                      "display":  "11월 22일",
+                                      "dow":  "일",
+                                      "iso":  "2026-11-22"
+                                  },
+                         "home":  "광주",
+                         "away":  "부천",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-puchhon-1995-gvangyu-smotret-onlayn/"
+                     },
+                     {
+                         "round":  37,
+                         "gameId":  "2566773",
+                         "date":  {
+                                      "display":  "11월 28일",
+                                      "dow":  "토",
+                                      "iso":  "2026-11-28"
+                                  },
+                         "home":  "서울",
+                         "away":  "대전",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-tedjon-sitizen-seul-smotret-onlayn/"
+                     },
+                     {
+                         "round":  37,
+                         "gameId":  "2566777",
+                         "date":  {
+                                      "display":  "11월 29일",
+                                      "dow":  "일",
+                                      "iso":  "2026-11-29"
+                                  },
+                         "home":  "울산",
+                         "away":  "전북",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-chonbuk-motors-ulsan-hende-smotret-onlayn/"
+                     },
+                     {
+                         "round":  37,
+                         "gameId":  "2566778",
+                         "date":  {
+                                      "display":  "11월 29일",
+                                      "dow":  "일",
+                                      "iso":  "2026-11-29"
+                                  },
+                         "home":  "인천",
+                         "away":  "강원",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-kanvon-inchhon-yun-smotret-onlayn/"
+                     },
+                     {
+                         "round":  37,
+                         "gameId":  "2566774",
+                         "date":  {
+                                      "display":  "11월 28일",
+                                      "dow":  "토",
+                                      "iso":  "2026-11-28"
+                                  },
+                         "home":  "안양",
+                         "away":  "제주",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-anyan-chedju-yunayted-smotret-onlayn/"
+                     },
+                     {
+                         "round":  37,
+                         "gameId":  "2566775",
+                         "date":  {
+                                      "display":  "11월 28일",
+                                      "dow":  "토",
+                                      "iso":  "2026-11-28"
+                                  },
+                         "home":  "부천",
+                         "away":  "김천",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-puchhon-1995-sangju-sangmu-smotret-onlayn/"
+                     },
+                     {
+                         "round":  37,
+                         "gameId":  "2566776",
+                         "date":  {
+                                      "display":  "11월 28일",
+                                      "dow":  "토",
+                                      "iso":  "2026-11-28"
+                                  },
+                         "home":  "포항",
+                         "away":  "광주",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-gvangyu-phohan-stilers-smotret-onlayn/"
+                     },
+                     {
+                         "round":  38,
+                         "gameId":  "2566779",
+                         "date":  {
+                                      "display":  "12월 5일",
+                                      "dow":  "토",
+                                      "iso":  "2026-12-05"
+                                  },
+                         "home":  "안양",
+                         "away":  "광주",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-anyan-gvangyu-smotret-onlayn/"
+                     },
+                     {
+                         "round":  38,
+                         "gameId":  "2566780",
+                         "date":  {
+                                      "display":  "12월 5일",
+                                      "dow":  "토",
+                                      "iso":  "2026-12-05"
+                                  },
+                         "home":  "김천",
+                         "away":  "포항",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-sangju-sangmu-phohan-stilers-smotret-onlayn/"
+                     },
+                     {
+                         "round":  38,
+                         "gameId":  "2566781",
+                         "date":  {
+                                      "display":  "12월 5일",
+                                      "dow":  "토",
+                                      "iso":  "2026-12-05"
+                                  },
+                         "home":  "제주",
+                         "away":  "부천",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-puchhon-1995-chedju-yunayted-smotret-onlayn/"
+                     },
+                     {
+                         "round":  38,
+                         "gameId":  "2566782",
+                         "date":  {
+                                      "display":  "12월 6일",
+                                      "dow":  "일",
+                                      "iso":  "2026-12-06"
+                                  },
+                         "home":  "대전",
+                         "away":  "울산",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-tedjon-sitizen-ulsan-hende-smotret-onlayn/"
+                     },
+                     {
+                         "round":  38,
+                         "gameId":  "2566783",
+                         "date":  {
+                                      "display":  "12월 6일",
+                                      "dow":  "일",
+                                      "iso":  "2026-12-06"
+                                  },
+                         "home":  "강원",
+                         "away":  "서울",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-kanvon-seul-smotret-onlayn/"
+                     },
+                     {
+                         "round":  38,
+                         "gameId":  "2566784",
+                         "date":  {
+                                      "display":  "12월 6일",
+                                      "dow":  "일",
+                                      "iso":  "2026-12-06"
+                                  },
+                         "home":  "전북",
+                         "away":  "인천",
+                         "homeScore":  null,
+                         "awayScore":  null,
+                         "href":  "/live/match-inchhon-yun-chonbuk-motors-smotret-onlayn/"
+                     }
                  ],
     "standings":  [
                       {
